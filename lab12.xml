@@ -1,0 +1,24 @@
+<web-app>
+
+    <servlet>
+        <servlet-name>LifeCycleServlet</servlet-name>
+        <servlet-class>LifeCycleServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LifeCycleServlet</servlet-name>
+        <url-pattern>/lifecycle</url-pattern>
+    </servlet-mapping>
+
+</web-app>
+
+Servlet Loaded
+      |
+      v
+   init()
+      |
+      v
+   service()  --> called multiple times
+      |
+      v
+   destroy()

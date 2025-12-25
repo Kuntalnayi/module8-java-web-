@@ -1,0 +1,23 @@
++-----------+        HTTP Request        +------------------+
+|           | ------------------------> |                  |
+|  Client   |                            |   Web Server     |
+| (Browser) | <------------------------ | (Tomcat Server)  |
+|           |        HTTP Response       |                  |
++-----------+                            +--------+---------+
+                                                   |
+                                                   |
+                                           Calls Servlet
+                                                   |
+                                                   v
+                                         +------------------+
+                                         |     Servlet      |
+                                         | (Java Code)      |
+                                         +--------+---------+
+                                                  |
+                                           Business Logic
+                                                  |
+                                                  v
+                                         +------------------+
+                                         |     Database     |
+                                         | (MySQL/Oracle)  |
+                                         +------------------+

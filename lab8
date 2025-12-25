@@ -1,0 +1,28 @@
++-------------------------------+
+|       Client / Browser        |
+|   (HTML, CSS, JavaScript)     |
++---------------+---------------+
+                |
+                | HTTP Request
+                v
++-------------------------------+
+|     Presentation Layer        |
+|  JSP, Servlets, JSF           |
+|  (User Interface Handling)   |
++---------------+---------------+
+                |
+                |
+                v
++-------------------------------+
+|     Business Logic Layer      |
+|  EJB, Service Classes         |
+|  (Application Logic)          |
++---------------+---------------+
+                |
+                |
+                v
++-------------------------------+
+|        Data Layer             |
+|  JDBC, ORM, Database          |
+|  (MySQL, Oracle, etc.)        |
++-------------------------------+

@@ -1,0 +1,16 @@
+<servlet>
+    <servlet-name>ConfigServlet</servlet-name>
+    <servlet-class>ConfigServlet</servlet-class>
+    <init-param>
+        <param-name>appName</param-name>
+        <param-value>MyWebApp</param-value>
+    </init-param>
+    <init-param>
+        <param-name>adminEmail</param-name>
+        <param-value>admin@example.com</param-value>
+    </init-param>
+</servlet>
+<servlet-mapping>
+    <servlet-name>ConfigServlet</servlet-name>
+    <url-pattern>/config</url-pattern>
+</servlet-mapping>

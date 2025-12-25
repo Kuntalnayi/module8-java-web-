@@ -1,0 +1,13 @@
+<web-app>
+
+    <servlet>
+        <servlet-name>GetPostServlet</servlet-name>
+        <servlet-class>GetPostServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>GetPostServlet</servlet-name>
+        <url-pattern>/getpost</url-pattern>
+    </servlet-mapping>
+
+</web-app>

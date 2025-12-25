@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pseudo-Class Lab</title>
+
+    <style>
+        /* Navigation Menu */
+        .menu a {
+            text-decoration: none;
+            color: blue;
+            margin-right: 15px;
+            font-size: 18px;
+        }
+
+        /* Hover Effect */
+        .menu a:hover {
+            color: red;
+        }
+
+        /* Form Styling */
+        input {
+            padding: 8px;
+            margin-top: 10px;
+            border: 1px solid gray;
+        }
+
+        /* Focus Effect */
+        input:focus {
+            border-color: green;
+            background-color: #e6ffe6;
+            outline: none;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <h2>Navigation Menu</h2>
+    <div class="menu">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <hr>
+
+    <!-- Form Section -->
+    <h2>User Form</h2>
+    <form>
+        <label>Name:</label><br>
+        <input type="text"><br>
+
+        <label>Email:</label><br>
+        <input type="email"><br>
+    </form>
+
+</body>
+</html>
